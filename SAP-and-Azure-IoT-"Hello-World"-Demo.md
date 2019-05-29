@@ -27,6 +27,20 @@ Summarized this demo is a basic extension of an existing Azure IoT tutorial to d
 
 -For excel users the current sales order SAP ECC will be displayed in Excel 
 
+# Demo implementation
+
+The following steps are required to implement the demo:
+-Raspberry PI emulator
+
+-Notifications with Azure Logic Apps
+
+-Get access to public SAP system
+
+-Adjust Logic-App
+
+-Show sales order in Excel
+
+![Demo flow](https://github.com/ROBROICH/REPO1/blob/master/images/DEMO_FLOW.jpg)
+
 # Demo implementation step 1: Raspberry PI emulator & Notifications with Azure Logic Apps
 
-![Demo step 1](https://github.com/ROBROICH/REPO1/blob/master/images/demo_step_1.png)
