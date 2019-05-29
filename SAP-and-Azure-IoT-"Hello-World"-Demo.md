@@ -42,5 +42,10 @@ The following steps are required to implement the demo:
 
 ![Demo flow](https://github.com/ROBROICH/REPO1/blob/master/images/DEMO_FLOW.jpg)
 
-# Demo implementation step 1: Raspberry PI emulator & Notifications with Azure Logic Apps
+# Raspberry PI emulator & Notifications with Azure Logic Apps
+
+* Implement Raspberry PI emulator tutorial ([Link](https://docs.microsoft.com/en-us/azure/iot-hub/iot-hub-raspberry-pi-web-simulator-get-started))
+
+* Implement IoT remote monitoring and notifications with Azure Logic Apps connecting your IoT hub and mailbox tutorial ([Link](https://docs.microsoft.com/en-us/azure/iot-hub/iot-hub-monitoring-notifications-with-azure-logic-apps)) _ Stop at the paragraph “Configure the logic app trigger”_
+
 
