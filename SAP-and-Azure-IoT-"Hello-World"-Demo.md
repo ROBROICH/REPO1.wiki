@@ -42,10 +42,55 @@ The following steps are required to implement the demo:
 
 ![Demo flow](https://github.com/ROBROICH/REPO1/blob/master/images/DEMO_FLOW.jpg)
 
-# Raspberry PI emulator & Notifications with Azure Logic Apps
+## Raspberry PI emulator & Notifications with Azure Logic Apps
 
 * Implement Raspberry PI emulator tutorial ([Link](https://docs.microsoft.com/en-us/azure/iot-hub/iot-hub-raspberry-pi-web-simulator-get-started))
 
 * Implement IoT remote monitoring and notifications with Azure Logic Apps connecting your IoT hub and mailbox tutorial ([Link](https://docs.microsoft.com/en-us/azure/iot-hub/iot-hub-monitoring-notifications-with-azure-logic-apps)) _ Stop at the paragraph “Configure the logic app trigger”_
 
+## Access to public SAP demo system
 
+* Get access to SAP Gateway demo system([Link](https://blogs.sap.com/2017/12/05/new-sap-gateway-demo-system-available/comment-page-1/))
+
+* Get familiar with [GWSampleBasic](https://sapes5.sapdevcenter.com/sap/opu/odata/iwbep/GWSAMPLE_BASIC/SalesOrderSet?(%270500000001%27)/ToLineItems)Odata Service ([Visual-Code REST Client](https://github.com/Huachao/vscode-restclient))
+
+```
+
+# sapes5.sapdevcenter.com
+# Authorization: YOURUSERNAME:YOURPWD
+
+# @name login
+GET https://sapes5.sapdevcenter.com/sap/opu/odata/iwbep/GWSAMPLE_BASIC/$metadata HTTP/1.1
+Authorization: Basic YOURUSERNAME:YOURPWD
+X-CSRF-Token: fetch
+
+@authToken = {{login.response.headers.X-CSRF-Token}}
+
+# @name salesOrder
+POST https://sapes5.sapdevcenter.com/sap/opu/odata/iwbep/GWSAMPLE_BASIC/SalesOrderSet HTTP/1.1
+Authorization: YOURUSERNAME:YOURPWD
+X-CSRF-Token: {{authToken}}
+Content-Type: application/json
+
+
+{
+   "SalesOrderID" : "0500000011",
+    "Note" : "SAP MFST DEMO 1234",
+	"NoteLanguage" : "E",
+	"CustomerID" : "0100000000",
+	"CustomerName" : "SAP",
+	"CurrencyCode" : "EUR",
+	"GrossAmount" : "99",
+	"NetAmount" : "100",
+	"TaxAmount" : "200",
+	"LifecycleStatus" : "N",
+	"LifecycleStatusDescription" : "New",
+	"BillingStatus" : "",
+	"BillingStatusDescription" : "Initial",
+	"DeliveryStatus" : null,
+	"DeliveryStatusDescription" : "Initial",
+	"CreatedAt" : "2012-10-10T00:00:00",
+	"ChangedAt" : "2014-10-10T00:00:00"
+}
+
+```
