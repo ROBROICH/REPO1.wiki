@@ -99,7 +99,7 @@ Content-Type: application/json
 
 ## Logic App implementation 
 
-Finish the [tutorial](https://docs.microsoft.com/en-us/azure/iot-hub/iot-hub-monitoring-notifications-with-azure-logic-apps)until : Configure the logic app trigger / 5. Create a service bus connection.
+Finish the [tutorial](https://docs.microsoft.com/en-us/azure/iot-hub/iot-hub-monitoring-notifications-with-azure-logic-apps) until : Configure the logic app trigger / 5. Create a service bus connection.
 Instead of creating an STMP connection, create a HTTP GET Action
 
 ### GET Request 
@@ -149,3 +149,4 @@ Cookie:
 @{replace(outputs('GET')['headers']['Set-cookie'], ',', ';')}
 
 ```
+![Post request](https://github.com/ROBROICH/REPO1/blob/master/images/post.png)
