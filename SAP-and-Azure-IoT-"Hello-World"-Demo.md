@@ -167,6 +167,7 @@ Connect to Odata datasource
 
 `URL:  https://sapes5.sapdevcenter.com/sap/opu/odata/iwbep/GWSAMPLE_BASIC/SalesOrderSet`
 
+![Excel screen](https://github.com/ROBROICH/REPO1/blob/master/images/excel.png)
 
 Display results: 
 
