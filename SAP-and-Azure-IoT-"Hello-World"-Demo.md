@@ -150,3 +150,11 @@ Cookie:
 
 ```
 ![Post request](https://github.com/ROBROICH/REPO1/blob/master/images/post.png)
+
+## Run the demo 
+* Run the logic app
+* Run the Raspberry emulator. Wait until the emulator sends an alert, when temperature is >30°
+* The logic app gets executed 
+
+![Logic App](https://github.com/ROBROICH/REPO1/blob/master/images/post_finished.png)
+
