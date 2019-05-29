@@ -158,3 +158,8 @@ Cookie:
 
 ![Logic App](https://github.com/ROBROICH/REPO1/blob/master/images/post_finished.png)
 
+## Check data in excel 
+After the logic app got executed, the data is stored in SAP and available for consumption by business users. 
+
+![Run the demo](https://github.com/ROBROICH/REPO1/blob/master/images/run%20the%20demo.png)
+
