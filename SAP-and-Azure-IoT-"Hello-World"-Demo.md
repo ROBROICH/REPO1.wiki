@@ -171,3 +171,5 @@ Connect to Odata datasource
 
 Display results: 
 
+![Result](https://github.com/ROBROICH/REPO1/blob/master/images/excel1.png)
+
