@@ -163,3 +163,10 @@ After the logic app got executed, the data is stored in SAP and available for co
 
 ![Run the demo](https://github.com/ROBROICH/REPO1/blob/master/images/run%20the%20demo.png)
 
+Connect to Odata datasource
+
+`URL:  https://sapes5.sapdevcenter.com/sap/opu/odata/iwbep/GWSAMPLE_BASIC/SalesOrderSet`
+
+
+Display results: 
+
