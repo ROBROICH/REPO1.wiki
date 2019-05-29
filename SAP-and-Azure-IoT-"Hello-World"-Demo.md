@@ -54,6 +54,8 @@ The following steps are required to implement the demo:
 
 * Get familiar with [GWSampleBasic](https://sapes5.sapdevcenter.com/sap/opu/odata/iwbep/GWSAMPLE_BASIC/SalesOrderSet?(%270500000001%27)/ToLineItems)Odata Service ([Visual-Code REST Client](https://github.com/Huachao/vscode-restclient))
 
+Coding for VSCode Restclient
+
 ```
 
 # sapes5.sapdevcenter.com
@@ -94,3 +96,21 @@ Content-Type: application/json
 }
 
 ```
+
+## Logic App implementation 
+
+Finish the [tutorial](https://docs.microsoft.com/en-us/azure/iot-hub/iot-hub-monitoring-notifications-with-azure-logic-apps)until : Configure the logic app trigger / 5. Create a service bus connection.
+Instead of creating an STMP connection, create a HTTP GET Action
+
+```
+URI: Link
+Header parameter:
+Connection: keep-alive
+X-CSRF-Token: fetch
+Authentication: Basic
+User/Pwd: Credentials for SAP demo system
+```
+GET Request 
+![GET Request](https://github.com/ROBROICH/REPO1/blob/master/images/Get1.jpg)
+
+
