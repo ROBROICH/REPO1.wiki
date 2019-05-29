@@ -102,15 +102,50 @@ Content-Type: application/json
 Finish the [tutorial](https://docs.microsoft.com/en-us/azure/iot-hub/iot-hub-monitoring-notifications-with-azure-logic-apps)until : Configure the logic app trigger / 5. Create a service bus connection.
 Instead of creating an STMP connection, create a HTTP GET Action
 
+### GET Request 
+
 ```
-URI: Link
+URI: https://sapes5.sapdevcenter.com/sap/opu/odata/iwbep/GWSAMPLE_BASIC/SalesOrderSet/
 Header parameter:
 Connection: keep-alive
 X-CSRF-Token: fetch
 Authentication: Basic
 User/Pwd: Credentials for SAP demo system
 ```
-GET Request 
+
 ![GET Request](https://github.com/ROBROICH/REPO1/blob/master/images/Get1.jpg)
 
+### POST Request 
 
+* Append a HTTP POST Action to the GET-request 
+* The logic app creates an SAP sales order via the Odata Gateway
+
+```
+Headers: 
+"Connection": "keep-alive",
+"X-Requested-With": "XMLHttpRequest",
+"x-csrf-token": "@outputs('GET')['headers']['x-csrf-token']"
+
+Body:
+                        "BillingStatus": "",
+                        "BillingStatusDescription": "Initial",
+                        "ChangedAt": "2014-10-10T00:00:00",
+                        "CreatedAt": "2012-10-10T00:00:00",
+                        "CurrencyCode": "EUR",
+                        "CustomerID": "0100000000",
+                        "CustomerName": "SAP",
+                        "DeliveryStatus": null,
+                        "DeliveryStatusDescription": "Initial",
+                        "GrossAmount": "2000",
+                        "LifecycleStatus": "N",
+                        "LifecycleStatusDescription": "New",
+                        "NetAmount": "100",
+                        "Note": "SAP and Azure in Berlin",
+                        "NoteLanguage": "E",
+                        "SalesOrderID": "0500000011",
+                        "TaxAmount": "200"
+
+Cookie: 
+@{replace(outputs('GET')['headers']['Set-cookie'], ',', ';')}
+
+```
