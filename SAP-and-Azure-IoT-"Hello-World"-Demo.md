@@ -1,10 +1,8 @@
 # Introduction 
 
-Earlier this year [Microsoft and SAP announced an extended partnership to Internet of Things ](https://azure.microsoft.com/en-us/blog/microsoft-and-sap-extend-partnership-to-internet-of-things/)
+This demo is a basic extension of an existing Azure IoT tutorial to demonstrate SAP connectivity leveraging a public SAP Gateway demo system. 
 
-In parallel to this announcement basic demo scenarios leveraging Azure IoT and SAP Gateway system were already available. 
-
-The intention is to have a public repeatable setup of the demo based on:
+The intention is to have a public repeatable SAP and Azure IoT demo based on:
 
 -Public Azure Raspberry emulator
 
@@ -13,7 +11,7 @@ The intention is to have a public repeatable setup of the demo based on:
 -Public SAP demo system 
 
 
-Summarized this demo is a basic extension of an existing Azure IoT tutorial to demonstrate SAP connectivity leveraging a public SAP Gateway demo system. 
+
 
 ![Demo high level overview](https://github.com/ROBROICH/REPO1/blob/master/images/DEMO_ARCHITECTURE.jpg)
 
