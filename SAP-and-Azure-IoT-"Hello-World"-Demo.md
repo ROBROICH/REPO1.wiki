@@ -2,7 +2,7 @@
 
 This demo is a basic extension of an existing Azure IoT tutorial to demonstrate SAP connectivity leveraging a public SAP Gateway demo system. 
 
-The intention is to have a public repeatable SAP and Azure IoT demo based on:
+The intention is to have a repeatable and public SAP and Azure IoT demo based on:
 
 -Public Azure Raspberry emulator
 
@@ -96,6 +96,7 @@ Content-Type: application/json
 ```
 
 ## Logic App implementation 
+Remark: Without the support of Bartosz Jarkowski the demo would end here. Further details [here](https://blogs.sap.com/2019/05/28/your-sap-on-azure-part-18-the-story-of-a-missing-csrf-token/). 
 
 Finish the [tutorial](https://docs.microsoft.com/en-us/azure/iot-hub/iot-hub-monitoring-notifications-with-azure-logic-apps) until : Configure the logic app trigger / 5. Create a service bus connection.
 Instead of creating an STMP connection, create a HTTP GET Action
