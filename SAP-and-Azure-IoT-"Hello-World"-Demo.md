@@ -171,5 +171,5 @@ Connect to Odata datasource
 
 Display results: 
 
-![Result](https://github.com/ROBROICH/REPO1/blob/master/images/excel1.png = 650x750)
+![Result](https://github.com/ROBROICH/REPO1/blob/master/images/excel1.png)
 
